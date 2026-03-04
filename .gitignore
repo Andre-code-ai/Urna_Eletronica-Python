@@ -10,5 +10,5 @@ senha.env
 __pycache__/
 *.pyc
 
-# Arquivos de estudo (coloque o nome do arquivo py que você não quer subir)
+# Arquivos de estudos
 aula1.py
